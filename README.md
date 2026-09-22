@@ -17,6 +17,7 @@ Personal Agent Skills maintained by [wfnuser](https://github.com/wfnuser). Each 
 | --- | --- |
 | `xiaohongshu-longform` | Compile long-form prose into a continuous-reading Xiaohongshu carousel with natural pagination and recurring series presets. |
 | `super-reading` | Produce a fixed three-page paper-reading deck and matching HTML explainer. |
+| `interactive-teaching-html` | Build source-grounded or standalone interactive teaching pages with natural derivations, linked visualizations, and optional self-tests. |
 | `storage-analyzer` | Analyze macOS or Windows disk usage and generate a safe, interactive cleanup report. |
 
 The writing Skills produce or refine the canonical article. Presentation Skills consume an approved article or analysis and generate a derivative artifact. Continuous long-form pages belong to `xiaohongshu-longform`; discrete knowledge or promotional cards should use a dedicated social-card Skill such as [`guizang-social-card-skill`](https://github.com/op7418/guizang-social-card-skill) rather than being mixed into the long-form compiler.

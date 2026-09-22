@@ -1,0 +1,4 @@
+interface:
+  display_name: "Interactive Teaching HTML"
+  short_description: "制作追本溯源、概念先行、可交互并可选自测的教学网页"
+  default_prompt: "请使用 $interactive-teaching-html 制作或改进一份交互式教学 HTML：从问题和思想来源自然推导概念，先定义再使用，用贯穿例子连接不同视角，并按需加入就地自测。"
