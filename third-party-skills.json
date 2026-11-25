@@ -14,6 +14,34 @@
       "skills": ["guizang-social-card-skill"],
       "license": "AGPL-3.0",
       "purpose": "Discrete social and knowledge cards with one claim or visual idea per card."
+    },
+    {
+      "name": "HyperFrames",
+      "source": "heygen-com/hyperframes",
+      "skills": ["hyperframes", "hyperframes-cli", "hyperframes-registry", "media-use"],
+      "license": "Apache-2.0",
+      "purpose": "HTML-to-MP4 programmatic video composition, deterministic rendering, static/layout/audio checks, and media workflows."
+    },
+    {
+      "name": "3brown1blue",
+      "source": "AmitSubhash/3brown1blue",
+      "skills": ["manim"],
+      "license": "MIT",
+      "purpose": "Grant Sanderson's 3Blue1Brown visual design principles, entity-color binding, and mathematical explanation checklists."
+    },
+    {
+      "name": "Motionmaxxing",
+      "source": "Tejashmakwana/motionmaxxing",
+      "skills": ["motionmaxxing"],
+      "license": "Apache-2.0",
+      "purpose": "Motion-graphics craft rules, sound-sync timing discipline, and anti-AI-slop visual review gates."
+    },
+    {
+      "name": "Video Spec Builder",
+      "source": "feicaiclub/video-spec-builder",
+      "skills": ["video-spec-builder"],
+      "license": "MIT",
+      "purpose": "Structured second-by-second storyboard specification builder for HyperFrames video projects."
     }
   ]
 }
