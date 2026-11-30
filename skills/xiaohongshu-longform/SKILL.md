@@ -14,6 +14,7 @@ Compile one canonical article into a readable Xiaohongshu carousel without creat
 3. Record the canonical source and chosen series in `source.md`.
 4. Copy `assets/continuous-essay.html` and `assets/render.cjs` into the derivative project instead of starting from blank files.
 5. Preserve article order and paginate naturally.
+6. Deliver a ready-to-paste opening for the Xiaohongshu post in `caption.md`, alongside the images.
 
 ## Canonical-source rule
 
@@ -31,6 +32,7 @@ Each derivative folder should contain:
 ```text
 <slug>/
 ├── source.md
+├── caption.md
 ├── index.html
 ├── render.cjs
 ├── assets/
@@ -50,6 +52,18 @@ cover: final cover copy
 images: semantic anchor or unanchored
 page_plan: ordered page roles
 ```
+
+## Xiaohongshu post opening
+
+Every export includes `caption.md`: a short opening paragraph for the post's text field, separate from the cover and article images. If the user asks only to revise an existing opening, update this file without re-rendering unchanged images. Explicit image-only requests can omit it.
+
+- Write in the author's first-person, conversational voice, using the current article and supplied wording as evidence. For personal reflections, usually 2–4 short sentences (roughly 60–120 Chinese characters) are enough.
+- Begin with the immediate situation or reason for this entry, mention one or two concrete experiences, then end on a small, natural observation. Adapt to the material; do not reuse the same opening every issue or force all three parts.
+- Preserve casual phrasing and understated humor. Avoid an article synopsis, a list of section names, marketing hooks, obligatory life lessons, or invented feelings and experiences.
+- When the user supplies a draft, lightly polish that draft rather than replacing its meaning. Do not insert the opening into the canonical blog or image body unless requested.
+- Keep the file ready to paste: the paragraph itself, with no production notes, explanatory heading, or automatic hashtags/CTA. Show the opening in the final handoff, or link the file if the response would otherwise be long.
+
+Example tone for a holiday entry: “放了几天假，干脆把两周的记录并成一篇写了。没专门赶景点，就在街区里随便走走、吃点东西、看两场电影。感觉还没做什么，假期一下子就过去了。” This illustrates cadence, not reusable factual content.
 
 ## Continuous-reading composition
 
@@ -86,5 +100,6 @@ page_plan: ordered page roles
 3. Adjust the body-page count until the final page is comfortably filled without clipping.
 4. Verify text clipping, image cropping, page order, repeated headings, and accidental blank lower bands.
 5. Show the cover and contact sheet before optional visual critique or publication.
+6. Include `caption.md`; confirm its opening is grounded in this issue and the canonical article remains unchanged.
 
 External publishing requires an explicit user request.

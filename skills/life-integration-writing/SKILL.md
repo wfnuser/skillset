@@ -44,6 +44,10 @@ When a previous entry in the same series exists, read it to recover naming, numb
 
 The familiar domains—输入、研究、工作、生活—are useful lenses, not mandatory quotas or universal headings. Preserve them when the series uses them; otherwise let the selected period determine the sections.
 
+## Papers in a personal retrospective
+
+Use a flat list under a shared heading such as `### 文献阅读`: one paper title (linked when a verified URL is available) followed by one short sentence about its key idea. Do not expand each paper into its own subsection, technical explanation, or research proposal unless requested. Keep the author's own research progress separate from the reading list, and do not count an earlier week's paper as newly read merely because it was discussed again.
+
 ## Interpretation and voice
 
 - Write in a candid, first-person, concrete, lightly conversational voice.

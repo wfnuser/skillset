@@ -16,9 +16,10 @@ Useful default structure:
 ```
 
 - Use a few descriptive `###` subheadings and ordinary paragraphs.
-- Keep courses and papers to the strongest impression or insight.
+- Keep courses brief: the topic and one memorable point usually suffice.
+- For papers, use a flat list of paper titles plus one short sentence each on the key idea, following the paper format in `SKILL.md`.
 - Do not force every research idea into its own subsection.
-- Prefer one to three short paragraphs per subtopic.
+- Prefer one to three short paragraphs per non-paper subtopic.
 - Add `输出` only when publishing work is central to that week.
 - A recurring series may use front matter such as `type: weekly`, `period`, `series`, `issue`, and `status`.
 
