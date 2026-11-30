@@ -13,9 +13,9 @@ Use this skill alongside `hyperframes`, `manim` (`3brown1blue` pedagogy/palette 
    - The `data-track-kind="captions"` track is strictly for **real subtitles** matching the exact spoken narration word-for-word.
    - **Never** put paraphrased summaries, bullet takeaways, or shortened headlines in the subtitle track. Concept takeaways, titles, and equations belong on `data-track-kind="graphics"` overlays, never disguised as captions.
    - Split every spoken sentence into readable short chunks (~10–18 CJK characters per line, single line) at natural Chinese/English phrase boundaries and align each chunk's `data-start` / `data-duration` to actual speech timestamps from TTS boundary events (`edge-tts` `WordBoundary` / `SentenceBoundary` calibrated against the trimmed waveform, or forced alignment), never holding one static summary across a 6–12 s paragraph.
-2. **Geometry before algebra + strict entity-color binding**:
-   - Never open with a raw textbook definition or a blank frame 0. Establish a concrete question or visual puzzle first; earn every formula entry geometrically before assembling equations.
-   - Bind one semantic hex color per mathematical entity across both equations and 3D/2D visuals throughout the entire film (e.g., Cyan `#3FB4C9`, Coral `#FC6255`, Magenta `#E15FCB`, Gold `#F9E04C`, Green `#83C167` on `#0E1117` slate).
+2. **Concrete intuition before formalism + strict entity-color binding**:
+   - Never open with a raw textbook definition or a blank frame 0. Establish a concrete question, paradox, or visual mechanism first, and earn every formula or technical term visually before introducing abstraction (geometry before algebra in math; token/signal flow before jargon in AI/CS; concrete dilemma before theory in economics/engineering).
+   - Bind one semantic hex color per core entity across equations, paper highlights, and 3D/2D visuals throughout the entire film (e.g., Cyan `#3FB4C9`, Coral `#FC6255`, Magenta/Violet `#C084FC`, Gold `#F9E04C`, Green `#83C167` on `#0E1117` slate).
    - Build in 1.0–1.35 s "epiphany pauses" after key questions and visual breakthroughs so the music breathes and the viewer absorbs the insight.
 3. **Clean storage boundary**:
    - Keep final publishable MP4, clean HTML compositions, generator scripts, design docs (`STORYLINES.md`, `SPEC.md`, `REVIEW.md`), and compact assets (subset fonts, vendored JS/KaTeX, SFX, MIDI, `timeline.json`) separated from build dependencies.
