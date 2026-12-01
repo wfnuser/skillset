@@ -1,0 +1,30 @@
+---
+name: social-publishing
+description: Prepare or publish an existing video, image post, or article on Xiaohongshu, Bilibili, or Zhihu, including metadata, covers, series, and separately configured platform settings. Use when the user asks to fill a publishing form, save a draft, or publish finished content.
+---
+
+# Social Publishing
+
+Work from the finished media and the author's latest wording. By default, prepare all requested fields, save where supported, and leave the live editor open for the author's final publication. A later explicit instruction to publish a specific post on a specific platform overrides that default for that post only; it does not authorize publishing on the other platforms.
+
+## Load the author's configuration
+
+Read [references/configuration.md](references/configuration.md) and the local configuration for the requested platform and series. Keep account identities, collection/group names, fixed captions, and campaign preferences out of this public Skill. Current user instructions take precedence; configuration never grants permission to publish by itself.
+
+## Shared workflow
+
+- When the author has configured their own creations as original by default, apply that declaration without asking again. Reposts, translations, adaptations, or uncertain provenance require a note for the author's final review; do not label them original automatically.
+- Originality and AI-content disclosure are separate. Apply a platform's AI-content declaration when the actual media warrants it, even for the author's own work.
+- Keep platform settings separate. A collection, category, topic, campaign, group, cover ratio, or signature on one platform is not a default for the others. Weekly-specific templates do not apply to unrelated math videos.
+- Retain edits the author has already made in the live editor. Verify the account, uploaded media, and selected settings using the current UI.
+- Reuse the existing generated cover variants: choose landscape or portrait according to the platform slot. Inspect additional crops for complete titles and key graphics. Do not substitute a video frame, platform AI cover, or redesigned image when approved covers already exist unless the author asks.
+- Track each platform as prepared, saved, blocked, or published based on observed evidence. An open editor is not proof of a saved draft; a local export is not a platform draft.
+
+## Platform references
+
+- Xiaohongshu: read [references/xiaohongshu.md](references/xiaohongshu.md).
+- Bilibili: read [references/bilibili.md](references/bilibili.md).
+- Zhihu: read [references/zhihu.md](references/zhihu.md).
+- WeChat Official Account articles use the existing `wechat-article-draft` Skill; keep its formatting, image hosting, and account-card rules there. Weekly naming and fixed fields remain in `life-integration-writing`'s weekly publishing preset.
+
+Record reusable UI behavior in the platform reference and personal values in the local configuration. Do not turn a campaign's current availability or a one-off title into a permanent default.

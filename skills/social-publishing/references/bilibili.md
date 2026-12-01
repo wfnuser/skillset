@@ -1,0 +1,11 @@
+# Bilibili
+
+- Keep Bilibili's title, description, tags, category, collection, and campaign choices separate from Xiaohongshu's.
+- For the author's own videos, select **自制** where offered. Apply AI-content disclosures according to the actual media.
+- Prefer an existing landscape cover; check the crop and mobile-size legibility.
+- Read the category and collection from Bilibili's own local configuration and verify them in the creator UI. When the user requests a collection and no matching one exists, create and join the agreed collection.
+- The current editor offers **含AI生成内容** and an independent **内容为自制：未经作者允许，禁止转载** declaration. Originality does not replace the AI label.
+- The cover editor may have separate **4:3 首页推荐** and **16:9 个人空间** slots. Upload the approved landscape cover to both, then adjust the 4:3 crop without cutting off its title; verify both previews. Clicking a video-frame thumbnail can replace the uploaded cover.
+- Auto-detected categories and tags may be unrelated. Check them after upload and remove unsuitable suggestions. Add tags one at a time and wait for the visible validation result before adding the next.
+- Upload completion may overwrite the initial title with the filename. Verify the final title after upload and cover editing; if form filling does not persist, use normal keyboard input and blur the field.
+- Honor the requested final action. After explicit publication, **稿件投递成功** confirms submission; the progress page separately shows transcoding and review. Do not describe review-in-progress as publicly available.

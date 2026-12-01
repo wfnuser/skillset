@@ -103,3 +103,5 @@ Example tone for a holiday entry: “放了几天假，干脆把两周的记录�
 6. Include `caption.md`; confirm its opening is grounded in this issue and the canonical article remains unchanged.
 
 External publishing requires an explicit user request.
+
+When asked to fill the platform editor, use `social-publishing` for platform settings and the final-review handoff. Keep weekly naming and fixed fields in the weekly writing preset.

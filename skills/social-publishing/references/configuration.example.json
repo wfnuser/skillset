@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "defaults": {
+    "final_action": "author_review",
+    "own_work_original": true,
+    "cover_policy": "use_existing_generated_variants"
+  },
+  "platforms": {
+    "xiaohongshu": {
+      "account_display_name": null,
+      "cover_variant": "portrait",
+      "campaigns": {"proactively_associate_relevant": false, "preferred_themes": []},
+      "series": {"example-series": {"collection": null, "group": null, "topics": [], "closing": null}}
+    },
+    "bilibili": {
+      "account_display_name": null,
+      "cover_variant": "landscape",
+      "series": {"example-series": {"collection": null, "category": null, "topics": []}}
+    },
+    "zhihu": {"account_display_name": null, "series": {}},
+    "wechat": {"account_display_name": null, "author": null, "series": {}}
+  }
+}

@@ -33,6 +33,20 @@ A PhD Weekly title can follow an established pattern such as:
 
 Treat this as a series preset, not a universal title. Preserve the author's pen name, institution suffix, numbering, and exact wording when known.
 
+### Weekly publishing
+
+Read the author's local publishing configuration before preparing platform derivatives: `$XDG_CONFIG_HOME/skillset/publishing.json`, or `~/.config/skillset/publishing.json` when XDG_CONFIG_HOME is unset. Read only the target platform and series. If no configuration exists, use the author's current instructions and recent published examples; never invent an account, collection, group, or recurring signature.
+
+- Take issue numbers and dates from the latest canonical article. Keep each platform's title pattern independent, including combined-issue punctuation.
+- The WeChat backend's **摘要** is a separate field from the article's opening quotation. Apply the configured summary pattern and date range; do not substitute an invented synopsis.
+- Prepare a short, independent Xiaohongshu caption. Apply configured closing text, real topic entities, collection, group, and originality settings only to the matching series.
+- For WeChat, use `wechat-article-draft`. Fill the configured author, original declaration, appreciation settings, collection, public source link, and native account card. Reuse approved screenshots/covers and verify both crop ratios.
+- Reread the canonical file before export because the author may edit concurrently. After a photo changes, update all requested derivatives from the same source.
+- Project UI illustrations should come from the current client or a recent screenshot supplied by the project maintainer. Do not label an old README/demo image as the new interface.
+- Record GitHub push, local export, platform draft save, and actual publication separately. A local HTML preview is not a WeChat draft. Preserve completed work on other platforms if one platform is unavailable.
+
+Platform interaction details and the final-action boundary belong to `social-publishing`; account and series values belong only to the local configuration.
+
 ## Monthly
 
 Purpose: discover what changed across the month and retain a few scenes that give those changes weight.

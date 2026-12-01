@@ -16,6 +16,8 @@ Personal Agent Skills maintained by [wfnuser](https://github.com/wfnuser). Each 
 | Skill | Purpose |
 | --- | --- |
 | `xiaohongshu-longform` | Compile long-form prose into a continuous-reading Xiaohongshu carousel with natural pagination and recurring series presets. |
+| `social-publishing` | Prepare or publish Xiaohongshu, Bilibili, and Zhihu content with separate platform settings and an explicit final-action boundary. |
+| `wechat-article-draft` | Format Markdown in the 绿意 theme and save a WeChat Official Account draft with a cover and a native account card for author review. |
 | `super-reading` | Produce a fixed three-page paper-reading deck and matching HTML explainer. |
 | `interactive-teaching-html` | Build source-grounded or standalone interactive teaching pages with natural derivations, linked visualizations, and optional self-tests. |
 | `math-video-3b1b` | Produce 3Blue1Brown-style mathematical and technical explainer videos with HyperFrames, verbatim speech-aligned Chinese subtitles, and FluidSynth chamber music. |
@@ -62,6 +64,10 @@ For local development, link all agents directly to this checkout so edits become
 ```
 
 Restart or open a new session after installing so each agent refreshes its Skill catalog.
+
+## Private publishing preferences
+
+Public Skills contain reusable workflows and neutral examples. Personal publishing settings live outside this repository at `$XDG_CONFIG_HOME/skillset/publishing.json` (default `~/.config/skillset/publishing.json`). Account names, collections, groups, signatures, and recurring captions are not pushed to GitHub. See the `social-publishing` configuration reference for the example format. Sync this file privately if multiple machines should share the same preferences.
 
 ## Update
 

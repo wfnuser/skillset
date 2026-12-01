@@ -7,3 +7,6 @@ node_modules/
 **/*.pyc
 **/output/
 **/preview-contact-sheet.png
+publishing.json
+publishing.local.*
+.local/
