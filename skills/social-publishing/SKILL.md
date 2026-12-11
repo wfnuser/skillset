@@ -13,12 +13,14 @@ Read [references/configuration.md](references/configuration.md) and the local co
 
 ## Shared workflow
 
+- When asked to mirror an edited post, read the actual post detail or latest editor text. A management list can omit the body. Preserve the title, wording and intentional deletions. Carry relevant topics into native fields and omit source-only campaigns unless requested.
+
 - When the author has configured their own creations as original by default, apply that declaration without asking again. Reposts, translations, adaptations, or uncertain provenance require a note for the author's final review; do not label them original automatically.
 - Originality and AI-content disclosure are separate. Apply a platform's AI-content declaration when the actual media warrants it, even for the author's own work.
 - Keep platform settings separate. A collection, category, topic, campaign, group, cover ratio, or signature on one platform is not a default for the others. Weekly-specific templates do not apply to unrelated math videos.
 - Retain edits the author has already made in the live editor. Verify the account, uploaded media, and selected settings using the current UI.
 - Reuse the existing generated cover variants: choose landscape or portrait according to the platform slot. Inspect additional crops for complete titles and key graphics. Do not substitute a video frame, platform AI cover, or redesigned image when approved covers already exist unless the author asks.
-- Track each platform as prepared, saved, blocked, or published based on observed evidence. An open editor is not proof of a saved draft; a local export is not a platform draft.
+- Track each platform as prepared, saved, submitted, under review, blocked, or published based on observed evidence. An open editor is not proof of a saved draft; a local export is not a platform draft.
 
 ## Platform references
 

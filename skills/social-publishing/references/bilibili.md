@@ -9,3 +9,4 @@
 - Auto-detected categories and tags may be unrelated. Check them after upload and remove unsuitable suggestions. Add tags one at a time and wait for the visible validation result before adding the next.
 - Upload completion may overwrite the initial title with the filename. Verify the final title after upload and cover editing; if form filling does not persist, use normal keyboard input and blur the field.
 - Honor the requested final action. After explicit publication, **稿件投递成功** confirms submission; the progress page separately shows transcoding and review. Do not describe review-in-progress as publicly available.
+- 存草稿 may redirect to the draft list after 已存入草稿箱. For a live handoff, reopen the saved title, check the cover, title, declaration, category, tags and collection, and leave 立即投稿 to the author. If the page changes to 稿件投递成功, stop and check 视频管理 for the existing BV number before any retry.
