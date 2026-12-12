@@ -19,6 +19,7 @@ Read [references/configuration.md](references/configuration.md) and the local co
 - Originality and AI-content disclosure are separate. Apply a platform's AI-content declaration when the actual media warrants it, even for the author's own work.
 - Keep platform settings separate. A collection, category, topic, campaign, group, cover ratio, or signature on one platform is not a default for the others. Weekly-specific templates do not apply to unrelated math videos.
 - Retain edits the author has already made in the live editor. Verify the account, uploaded media, and selected settings using the current UI.
+- For math videos, check for both episode-specific covers before uploading. If either is missing or stale, use the math-video-3b1b cover workflow with the episode sources to generate the needed variant. Preserve any approved, current variant. If the sources are missing, flag the gap before handoff.
 - Reuse the existing generated cover variants: choose landscape or portrait according to the platform slot. Inspect additional crops for complete titles and key graphics. Do not substitute a video frame, platform AI cover, or redesigned image when approved covers already exist unless the author asks.
 - Track each platform as prepared, saved, submitted, under review, blocked, or published based on observed evidence. An open editor is not proof of a saved draft; a local export is not a platform draft.
 
