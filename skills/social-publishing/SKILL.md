@@ -28,6 +28,7 @@ Read [references/configuration.md](references/configuration.md) and the local co
 - Xiaohongshu: read [references/xiaohongshu.md](references/xiaohongshu.md).
 - Bilibili: read [references/bilibili.md](references/bilibili.md).
 - Zhihu: read [references/zhihu.md](references/zhihu.md).
+- WeChat Channels (视频号). Check `platforms.wechat_channels.prepare_copy_pack_with_video` for every video handoff, including cross-posts. When enabled, save a small offline `wechat-channels.html` beside the episode with separate copy buttons for the full description (series title, latest author wording and relevant hashtags) and a punctuation-light short title. Provide a manual copy fallback and relative links to the MP4 and both covers. Keep campaign tags exclusive to their source platform. Keep declaration reminders outside the copied text. Include both fields directly in chat. Never put session links or credentials in the file. A copy pack does not authorize submission.
 - WeChat Official Account articles use the existing `wechat-article-draft` Skill; keep its formatting, image hosting, and account-card rules there. Weekly naming and fixed fields remain in `life-integration-writing`'s weekly publishing preset.
 
 Record reusable UI behavior in the platform reference and personal values in the local configuration. Do not turn a campaign's current availability or a one-off title into a permanent default.
