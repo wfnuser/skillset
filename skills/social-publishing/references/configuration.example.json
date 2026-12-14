@@ -2,11 +2,12 @@
   "schema_version": 1,
   "defaults": {
     "final_action": "author_review",
+    "publication_index": null,
     "own_work_original": true,
     "cover_policy": "use_existing_generated_variants"
   },
   "platforms": {
-    "blog": {"series": {"weekly": {"format": "article"}}},
+    "blog": {"series": {"weekly": {"format": "article", "deploy_first": false}}},
     "xiaohongshu": {
       "account_display_name": null,
       "cover_variant": "portrait",

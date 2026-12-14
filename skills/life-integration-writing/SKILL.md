@@ -88,7 +88,7 @@ After approval:
 - for weekly release preparation, follow [Weekly publishing](references/format-presets.md#weekly-publishing) and the author's local channel list. Prefer full articles on GitHub Pages, Zhihu, Bilibili and WeChat Official Accounts, and image carousels on Xiaohongshu and Douyin. Hand a WeChat draft to `wechat-article-draft`;
 - use a dedicated social-card skill when the content should be decomposed into one claim per card.
 
-Publishing, pushing to GitHub, and generating derivatives are separate actions and require an explicit request.
+For a requested weekly release, check the author's standing GitHub-first instruction in [Weekly publishing](references/format-presets.md#weekly-publishing). Confirm the live blog and record its reader URL before filling dependent channels. Drafting, review and export-only requests stay local. Keep the author's final approval on each social platform.
 
 For requested platform drafts, use `social-publishing` for shared originality preferences and platform-specific campaign/settings guidance, together with this Skill's weekly preset.
 

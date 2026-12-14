@@ -3,7 +3,7 @@
 ## Links to the author's work
 
 - For references to the author's own videos and articles, read `platforms.zhihu.preferred_work_link_platform` before filling the Zhihu version. Keep the canonical article and the other platforms' links unchanged. Retain primary sources for research, data, credits and licenses.
-- When the preference is `xiaohongshu`, match each work on the author's public profile by title, issue or episode and content. Use the note's public 分享 → 复制链接. Check that the reader-facing link opens the intended post. Keep required share parameters intact. Exclude editor URLs, login credentials and private session links. Keep per-post URLs in the local Zhihu draft, outside the shared Skill.
+- When the preference is `xiaohongshu`, check the [publication index](publication-links.md) first. Match each work by title, issue or episode and content. If missing or expired, use the note's public 分享 → 复制链接 on the author's profile. Verify that it opens the intended post and update the index. Keep required public share parameters intact. Exclude editor URLs, login credentials and private session links. Keep per-post URLs outside the shared Skill.
 - In 知乎, use 编辑链接 to replace the target without rewriting the text. Link unambiguous references such as the previous issue or a named short film at the original words. If a corresponding post is missing or unavailable, keep the original reference and flag it. Verify the visible wording, destinations and draft status after saving.
 
 ## Weekly articles

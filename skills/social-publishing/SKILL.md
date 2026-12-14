@@ -13,6 +13,9 @@ Read [references/configuration.md](references/configuration.md) and the local co
 
 ## Shared workflow
 
+- Follow the author's GitHub-first instruction for approved weekly releases. Check `platforms.blog.series.weekly.deploy_first` and the weekly preset. Push and verify the deployment, listing, article and images before other platforms use the permalink. Never include unrelated commits. A single-channel request or a request limited to drafts, revisions or exports does not trigger this sequence.
+- Read [Publication links](references/publication-links.md) before referencing older work and after each submission or manual handoff. Look up the matching work and platform, capture the public URL as soon as available, and reconcile pending entries. Never cite an edit page or a submission receipt as a published article.
+
 - For weekly posts, use the weekly publishing preset in `life-integration-writing` and the local `series.weekly` entry for each destination. GitHub Pages takes a blog article, Zhihu and Bilibili take long-form articles, WeChat takes a 公众号文章, and Xiaohongshu and Douyin take 图文. Prefer native articles where supported. Video instructions and video collections apply only to video uploads.
 - For long-form drafts, retain links and inline images from the latest article. Upload local originals where remote imports fail. For carousels, check the ordered images and use platform-specific captions. Check for an existing draft before creating one. Reopen saved drafts when possible and leave the final action to the author.
 - When asked to mirror an edited post, read the actual post detail or latest editor text. A management list can omit the body. Preserve the title, wording and intentional deletions. Carry relevant topics into native fields and omit source-only campaigns unless requested.

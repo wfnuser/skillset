@@ -9,3 +9,5 @@ Personal settings include account display names, handles, author signatures, ser
 The adjacent [configuration.example.json](configuration.example.json) is a neutral starting point, not an active configuration. Unknown values stay null or empty until supplied by the user or verified in the current UI. Do not copy one platform's values into another.
 
 When the user says “remember this in the Skill,” place reusable workflow knowledge in the Skill and personal values in this local file. Update existing configuration without discarding unrelated platforms or series. Explain this split in the handoff.
+
+`platforms.blog.series.weekly.deploy_first` records an author's explicit request to deploy the reviewed blog first during a weekly release. Keep other platforms at their own final-action boundary. `defaults.publication_index` is the path to the author's private publication index JSON file. The [link workflow](publication-links.md) maintains a readable Markdown view beside that file. Keep both files outside this repository.

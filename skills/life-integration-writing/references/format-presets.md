@@ -35,11 +35,16 @@ Treat this as a series preset, not a universal title. Preserve the author's pen 
 
 ### Weekly publishing
 
-For “准备发布”, prepare drafts for the configured weekly destinations from one saved revision. An explicit list in the current request takes priority. Read the platform names and formats from `platforms.<platform>.series.weekly`. Do not infer a weekly destination from video settings. A request for just one channel stays on that channel.
+For a weekly release, work from one saved, approved revision. Read the platform names and formats from `platforms.<platform>.series.weekly`. A narrower request takes priority. Drafting, checking, export-only and single-channel requests never expand into a multichannel deployment.
+
+1. Check the author's release instructions and `platforms.blog.series.weekly.deploy_first`. When the author has requested GitHub first for weekly releases, “准备发布” after review starts with GitHub Pages. An explicit hold or draft-only request overrides this. If deployment was never requested, keep the blog as a local preview.
+2. Fetch the deployment branch. Compare the approved article and its images against the remote. Isolate unrelated work. Build and push only the intended changes with a fast-forward push. If the same revision is already live, reuse it.
+3. Confirm the remote commit, the successful deployment for that revision, the issue on the public writing list, the reader page and the images. Record the verified public permalink and revision using `social-publishing`. If a step fails, report the exact stage and keep working on independent local assets. Don't distribute a guessed URL.
+4. Then prepare the other requested destinations. Use the verified blog URL for 公众号原文链接. For previous issues and videos, look up verified links by work and platform before pasting. A combined issue has a single entry. Check outstanding submissions from the prior handoff when the author publishes manually.
 
 | Destination | Native format | Draft to prepare |
 | --- | --- | --- |
-| GitHub Pages (`blog`) | Article | Match the previous post's front matter, permalink and local asset layout. Build or preview in isolation. Keep a push that triggers deployment separate from preparation. |
+| GitHub Pages (`blog`) | Article | Match the previous post's front matter, permalink and local asset layout. Follow the deployment order above. |
 | Xiaohongshu (`xiaohongshu`) | 图文 | Export the complete reading carousel with its weekly cover. Prepare a separate caption and the series settings. |
 | Zhihu (`zhihu`) | 文章 | Use 写文章. Preserve full text, headings, quotes, inline images and paper links. Apply the Zhihu preference for links to the author's own work. Verify 专栏收录 against `platforms.zhihu.series.weekly.column` in the local configuration. |
 | Bilibili (`bilibili`) | 专栏文章 | Use 专栏投稿. Follow the Bilibili weekly cover setting in `social-publishing` to typeset a landscape cover from the current carousel template. Verify images and references. |
@@ -48,7 +53,7 @@ For “准备发布”, prepare drafts for the configured weekly destinations fr
 
 Prefer the native article editor wherever long-form publishing is available. If an account only offers photo posts, use 图文 and record the change. If access is blocked, keep a local package for that channel and continue the others. Do not turn a weekly into a video. Never copy one channel's collection, tags or closing into another channel by default.
 
-Recheck the saved source before handoff. Refresh outdated derivatives while retaining the author's platform-specific edits. Report each destination as a local package, verified platform draft, submitted, or published. A planned blog URL is not live evidence. Stop before public submission and deploys until requested.
+Recheck the saved source before handoff. Refresh outdated derivatives while retaining the author's platform-specific edits. Report each destination as a local package, verified platform draft, submitted, or published. A planned blog URL is not live evidence. GitHub approval never grants permission to submit on other platforms.
 
 Read the author's local publishing configuration before preparing platform derivatives: `$XDG_CONFIG_HOME/skillset/publishing.json`, or `~/.config/skillset/publishing.json` when XDG_CONFIG_HOME is unset. Read only the target platform and series. If no configuration exists, use the author's current instructions and recent published examples; never invent an account, collection, group, or recurring signature.
 
