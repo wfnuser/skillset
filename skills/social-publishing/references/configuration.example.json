@@ -16,7 +16,7 @@
     "bilibili": {
       "account_display_name": null,
       "cover_variant": "landscape",
-      "series": {"weekly": {"format": "article", "collection": null, "category": null, "topics": []}}
+      "series": {"weekly": {"format": "article", "cover_variant": "weekly-integral-landscape", "collection": null, "category": null, "topics": []}}
     },
     "zhihu": {"account_display_name": null, "series": {"weekly": {"format": "article"}}},
     "douyin": {"account_display_name": null, "series": {"weekly": {"format": "carousel"}}},

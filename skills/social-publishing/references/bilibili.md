@@ -3,6 +3,8 @@
 ## Weekly articles
 
 - Open 专栏投稿 and check 草稿箱 for the same issue before 新的创作. Use the editable article pane, not the phone preview. A video series and a 专栏文集 are separate. Do not create a new 文集 without a request.
+- For the weekly article cover, use the current issue's approved Xiaohongshu typography in a landscape layout when `platforms.bilibili.series.weekly.cover_variant` is `weekly-integral-landscape`. Keep the series label, dates, integral and subtitle. Drop the swipe prompt and page number. Leave illustrations in the body. Never crop or stretch the portrait cover to fit.
+- From this Skill directory, run `node scripts/weekly_bilibili_cover.cjs <carousel/index.html> <article/cover-16x9.png>` with Playwright, Chromium and mathjax-full 3.x available. The renderer reads the three fields from the corresponding weekly cover and exports a separate 1920 × 1080 PNG. Inspect the integral limits, issue, dates, type and crop before handoff. If the author wants to upload it personally, provide the file and leave the editor untouched.
 - Paste the formatted article in sections around the original local images. Check each image against the paragraphs immediately before and after it. Recheck pasted links after the editor finishes processing them. If it strips external links, keep the titles in the text and append the missing addresses once under 参考链接. Preserve asset credits and licenses.
 - In 发布设置 choose 自定义封面, check the crop, and set originality and AI assistance independently. Only add a relevant available topic. Wait for 保存成功 after 保存为草稿. The editor URL may be generic, so identify the saved draft by its title.
 
