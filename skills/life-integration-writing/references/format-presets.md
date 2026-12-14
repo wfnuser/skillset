@@ -41,7 +41,7 @@ For “准备发布”, prepare drafts for the configured weekly destinations fr
 | --- | --- | --- |
 | GitHub Pages (`blog`) | Article | Match the previous post's front matter, permalink and local asset layout. Build or preview in isolation. Keep a push that triggers deployment separate from preparation. |
 | Xiaohongshu (`xiaohongshu`) | 图文 | Export the complete reading carousel with its weekly cover. Prepare a separate caption and the series settings. |
-| Zhihu (`zhihu`) | 文章 | Use 写文章. Preserve full text, headings, quotes, inline images and paper links. |
+| Zhihu (`zhihu`) | 文章 | Use 写文章. Preserve full text, headings, quotes, inline images and paper links. Apply the Zhihu preference for links to the author's own work. Verify 专栏收录 against `platforms.zhihu.series.weekly.column` in the local configuration. |
 | Bilibili (`bilibili`) | 专栏文章 | Use 专栏投稿. Follow the Bilibili weekly cover setting in `social-publishing` to typeset a landscape cover from the current carousel template. Verify images and references. |
 | Douyin (`douyin`) | 图文 | Reuse the verified reading pages in order. Supply an independent title and caption. Check the current page limit and cover crop. |
 | WeChat Official Account (`wechat`) | 公众号文章 | Use the configured article theme, 摘要, covers, references and account card. |

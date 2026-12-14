@@ -1,10 +1,18 @@
 # Zhihu
 
+## Links to the author's work
+
+- For references to the author's own videos and articles, read `platforms.zhihu.preferred_work_link_platform` before filling the Zhihu version. Keep the canonical article and the other platforms' links unchanged. Retain primary sources for research, data, credits and licenses.
+- When the preference is `xiaohongshu`, match each work on the author's public profile by title, issue or episode and content. Use the note's public 分享 → 复制链接. Check that the reader-facing link opens the intended post. Keep required share parameters intact. Exclude editor URLs, login credentials and private session links. Keep per-post URLs in the local Zhihu draft, outside the shared Skill.
+- In 知乎, use 编辑链接 to replace the target without rewriting the text. Link unambiguous references such as the previous issue or a named short film at the original words. If a corresponding post is missing or unavailable, keep the original reference and flag it. Verify the visible wording, destinations and draft status after saving.
+
 ## Weekly articles
 
 - Check 创作中心 → 草稿箱 → 文章草稿 before opening 写文章. Use the article editor for the complete text, including headings, citations, images and credits.
 - When pasting in sections, place the caret on a fresh line after the intended paragraph. In 图片, select the upload icon above 本地图片上传. Wait for the uploaded count and choose 插入图片. Verify the previous and next paragraphs, since an insertion can default to the beginning of the article.
-- Use 添加文章封面 for a separate cover. Set 创作声明 from the selection menu beside the help button. Choose relevant article topics. Use a column only when it is configured and available.
+- Use 添加文章封面 for a separate cover. Set 创作声明 from the selection menu beside the help button. Choose relevant article topics.
+- Read `platforms.zhihu.series.weekly.column` from the local configuration. If unset, preserve the editor's current selection. When configured, under 专栏收录 select 发布到专栏 and choose the exact column name. If the correct column is already selected, keep it. If it is unavailable, leave the draft intact and report the missing option. Never infer it from another platform's collection or apply the weekly preference to videos.
+- Verify both the selected radio button and the displayed column name in the final editor. 发布到专栏 sets the destination. The separate 发布 button submits the article and requires authorization for that action.
 - Verify the saved-draft indicator, headings, working links and loaded images. Keep the article edit page available for review.
 
 ## Videos

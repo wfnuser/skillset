@@ -18,7 +18,7 @@
       "cover_variant": "landscape",
       "series": {"weekly": {"format": "article", "cover_variant": "weekly-integral-landscape", "collection": null, "category": null, "topics": []}}
     },
-    "zhihu": {"account_display_name": null, "series": {"weekly": {"format": "article"}}},
+    "zhihu": {"account_display_name": null, "preferred_work_link_platform": null, "series": {"weekly": {"format": "article", "column": null}}},
     "douyin": {"account_display_name": null, "series": {"weekly": {"format": "carousel"}}},
     "wechat": {"account_display_name": null, "author": null, "series": {"weekly": {"format": "article"}}}
   }
