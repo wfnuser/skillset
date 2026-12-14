@@ -35,6 +35,21 @@ Treat this as a series preset, not a universal title. Preserve the author's pen 
 
 ### Weekly publishing
 
+For “准备发布”, prepare drafts for the configured weekly destinations from one saved revision. An explicit list in the current request takes priority. Read the platform names and formats from `platforms.<platform>.series.weekly`. Do not infer a weekly destination from video settings. A request for just one channel stays on that channel.
+
+| Destination | Native format | Draft to prepare |
+| --- | --- | --- |
+| GitHub Pages (`blog`) | Article | Match the previous post's front matter, permalink and local asset layout. Build or preview in isolation. Keep a push that triggers deployment separate from preparation. |
+| Xiaohongshu (`xiaohongshu`) | 图文 | Export the complete reading carousel with its weekly cover. Prepare a separate caption and the series settings. |
+| Zhihu (`zhihu`) | 文章 | Use 写文章. Preserve full text, headings, quotes, inline images and paper links. |
+| Bilibili (`bilibili`) | 专栏文章 | Use the account's long-form article editor, including 图文投稿 → 专栏 if available. Check image placement and references. |
+| Douyin (`douyin`) | 图文 | Reuse the verified reading pages in order. Supply an independent title and caption. Check the current page limit and cover crop. |
+| WeChat Official Account (`wechat`) | 公众号文章 | Use the configured article theme, 摘要, covers, references and account card. |
+
+Prefer the native article editor wherever long-form publishing is available. If an account only offers photo posts, use 图文 and record the change. If access is blocked, keep a local package for that channel and continue the others. Do not turn a weekly into a video. Never copy one channel's collection, tags or closing into another channel by default.
+
+Recheck the saved source before handoff. Refresh outdated derivatives while retaining the author's platform-specific edits. Report each destination as a local package, verified platform draft, submitted, or published. A planned blog URL is not live evidence. Stop before public submission and deploys until requested.
+
 Read the author's local publishing configuration before preparing platform derivatives: `$XDG_CONFIG_HOME/skillset/publishing.json`, or `~/.config/skillset/publishing.json` when XDG_CONFIG_HOME is unset. Read only the target platform and series. If no configuration exists, use the author's current instructions and recent published examples; never invent an account, collection, group, or recurring signature.
 
 - Take issue numbers and dates from the latest canonical article. Keep each platform's title pattern independent, including combined-issue punctuation.

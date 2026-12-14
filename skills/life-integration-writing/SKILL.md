@@ -85,7 +85,7 @@ After approval:
 
 - use `personal-blog-writing` when the draft needs structural or language polish;
 - use `xiaohongshu-longform` when it should become continuous-reading image pages;
-- for weekly publishing, read the author’s local configuration using [the weekly publishing workflow](references/format-presets.md#weekly-publishing); hand a WeChat draft to `wechat-article-draft`;
+- for weekly release preparation, follow [Weekly publishing](references/format-presets.md#weekly-publishing) and the author's local channel list. Prefer full articles on GitHub Pages, Zhihu, Bilibili and WeChat Official Accounts, and image carousels on Xiaohongshu and Douyin. Hand a WeChat draft to `wechat-article-draft`;
 - use a dedicated social-card skill when the content should be decomposed into one claim per card.
 
 Publishing, pushing to GitHub, and generating derivatives are separate actions and require an explicit request.

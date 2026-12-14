@@ -1,6 +1,6 @@
 ---
 name: social-publishing
-description: Prepare or publish an existing video, image post, or article on Xiaohongshu, Bilibili, or Zhihu, including metadata, covers, series, and separately configured platform settings. Use when the user asks to fill a publishing form, save a draft, or publish finished content.
+description: Prepare or publish a video, image post, or article on Xiaohongshu, Bilibili, Zhihu, or Douyin. Coordinate weekly blog and WeChat article handoffs. Use for publishing forms, drafts, covers, series, and per-platform settings.
 ---
 
 # Social Publishing
@@ -13,6 +13,8 @@ Read [references/configuration.md](references/configuration.md) and the local co
 
 ## Shared workflow
 
+- For weekly posts, use the weekly publishing preset in `life-integration-writing` and the local `series.weekly` entry for each destination. GitHub Pages takes a blog article, Zhihu and Bilibili take long-form articles, WeChat takes a 公众号文章, and Xiaohongshu and Douyin take 图文. Prefer native articles where supported. Video instructions and video collections apply only to video uploads.
+- For long-form drafts, retain links and inline images from the latest article. Upload local originals where remote imports fail. For carousels, check the ordered images and use platform-specific captions. Check for an existing draft before creating one. Reopen saved drafts when possible and leave the final action to the author.
 - When asked to mirror an edited post, read the actual post detail or latest editor text. A management list can omit the body. Preserve the title, wording and intentional deletions. Carry relevant topics into native fields and omit source-only campaigns unless requested.
 
 - When the author has configured their own creations as original by default, apply that declaration without asking again. Reposts, translations, adaptations, or uncertain provenance require a note for the author's final review; do not label them original automatically.
@@ -28,6 +30,7 @@ Read [references/configuration.md](references/configuration.md) and the local co
 - Xiaohongshu: read [references/xiaohongshu.md](references/xiaohongshu.md).
 - Bilibili: read [references/bilibili.md](references/bilibili.md).
 - Zhihu: read [references/zhihu.md](references/zhihu.md).
+- Douyin: read [references/douyin.md](references/douyin.md).
 - WeChat Channels (视频号). Check `platforms.wechat_channels.prepare_copy_pack_with_video` for every video handoff, including cross-posts. When enabled, save a small offline `wechat-channels.html` beside the episode with separate copy buttons for the full description (series title, latest author wording and relevant hashtags) and a punctuation-light short title. Provide a manual copy fallback and relative links to the MP4 and both covers. Keep campaign tags exclusive to their source platform. Keep declaration reminders outside the copied text. Include both fields directly in chat. Never put session links or credentials in the file. A copy pack does not authorize submission.
 - WeChat Official Account articles use the existing `wechat-article-draft` Skill; keep its formatting, image hosting, and account-card rules there. Weekly naming and fixed fields remain in `life-integration-writing`'s weekly publishing preset.
 

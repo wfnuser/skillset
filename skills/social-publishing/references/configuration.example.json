@@ -6,18 +6,20 @@
     "cover_policy": "use_existing_generated_variants"
   },
   "platforms": {
+    "blog": {"series": {"weekly": {"format": "article"}}},
     "xiaohongshu": {
       "account_display_name": null,
       "cover_variant": "portrait",
       "campaigns": {"proactively_associate_relevant": false, "preferred_themes": []},
-      "series": {"example-series": {"collection": null, "group": null, "topics": [], "closing": null}}
+      "series": {"weekly": {"format": "carousel", "collection": null, "group": null, "topics": [], "closing": null}}
     },
     "bilibili": {
       "account_display_name": null,
       "cover_variant": "landscape",
-      "series": {"example-series": {"collection": null, "category": null, "topics": []}}
+      "series": {"weekly": {"format": "article", "collection": null, "category": null, "topics": []}}
     },
-    "zhihu": {"account_display_name": null, "series": {}},
-    "wechat": {"account_display_name": null, "author": null, "series": {}}
+    "zhihu": {"account_display_name": null, "series": {"weekly": {"format": "article"}}},
+    "douyin": {"account_display_name": null, "series": {"weekly": {"format": "carousel"}}},
+    "wechat": {"account_display_name": null, "author": null, "series": {"weekly": {"format": "article"}}}
   }
 }

@@ -1,5 +1,13 @@
 # Bilibili
 
+## Weekly articles
+
+- Open 专栏投稿 and check 草稿箱 for the same issue before 新的创作. Use the editable article pane, not the phone preview. A video series and a 专栏文集 are separate. Do not create a new 文集 without a request.
+- Paste the formatted article in sections around the original local images. Check each image against the paragraphs immediately before and after it. Recheck pasted links after the editor finishes processing them. If it strips external links, keep the titles in the text and append the missing addresses once under 参考链接. Preserve asset credits and licenses.
+- In 发布设置 choose 自定义封面, check the crop, and set originality and AI assistance independently. Only add a relevant available topic. Wait for 保存成功 after 保存为草稿. The editor URL may be generic, so identify the saved draft by its title.
+
+## Videos
+
 - Keep Bilibili's title, description, tags, category, collection, and campaign choices separate from Xiaohongshu's.
 - For the author's own videos, select **自制** where offered. Apply AI-content disclosures according to the actual media.
 - Prefer an existing landscape cover; check the crop and mobile-size legibility.

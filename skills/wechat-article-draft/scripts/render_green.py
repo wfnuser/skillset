@@ -86,7 +86,12 @@ def make_preview(rich, destination, title, author='', summary='', source_url='')
             img['src'] = local
             downloads.append(destination / unquote(local))
             alt = img.get('alt', f'配图 {index}')
-            cards.append(f'''<div class="asset-card"><img src="{escape(local, quote=True)}" alt="{escape(alt, quote=True)}">
+            # Keep file:// clipboard access independent of CORS. This data is only
+            # in the helper card, never in the article pasted into the editor.
+            asset = downloads[-1]
+            mime = mimetypes.guess_type(asset.name)[0] or 'application/octet-stream'
+            preview = 'data:' + mime + ';base64,' + base64.b64encode(asset.read_bytes()).decode('ascii')
+            cards.append(f'''<div class="asset-card"><img src="{preview}" alt="{escape(alt, quote=True)}">
 <p>{index}. {escape(alt)}</p><button data-copy-image="{escape(local, quote=True)}">复制图片 {index}</button>
 <a href="{escape(local, quote=True)}" download>下载原图</a><span class="asset-status" aria-live="polite"></span></div>''')
     with zipfile.ZipFile(destination / '配图.zip', 'w', compression=zipfile.ZIP_DEFLATED) as archive:
@@ -105,8 +110,9 @@ def make_preview(rich, destination, title, author='', summary='', source_url='')
 <p>原创、转载授权、赞赏和合集：按本次稿件的发布配置在后台核对。</p>
 <p>文末通过公众号编辑器插入本次目标账号的名片。当前为本地预览，尚未存入公众号后台。</p>
 </aside><nav><button id="copy">复制绿意正文</button><span id="status" aria-live="polite"></span></nav>
-<details><summary>配图导入失败时，逐张复制图片或下载上传</summary>
-<p>正文复制包含外链图片地址。若微信显示图片导入失败，在对应位置粘贴下方复制的图片文件；也可下载配图后上传。只有微信成功导入后，图片才不再依赖外链。</p>
+<div id="offline-copy"></div>
+<details><summary>逐张复制图片或下载上传</summary>
+<p>整篇复制会使用图片外链。若微信无法导入，可逐张粘贴或上传原图。保存草稿后请检查图片是否加载成功。</p>
 <p><a href="配图.zip" download>下载全部配图</a></p><div class="asset-grid">''' + ''.join(cards) + '</div></details>'
     css = '''body{max-width:680px;margin:24px auto;padding:0 18px;color:#222;font-family:"PingFang SC",sans-serif}nav{margin:24px 0}button{background:#27784e;color:white;border:0;padding:10px 18px;font-size:15px;border-radius:5px;cursor:pointer}#status,.asset-status{margin-left:12px;font-size:13px}h1{font-size:24px}.release-meta{background:#f2f8f4;padding:16px;border-radius:8px}.release-meta p{line-height:1.7}details{margin:20px 0;padding:14px;border:1px solid #ccdcd1;border-radius:8px}.asset-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.asset-card img{width:100%;height:130px;object-fit:contain;background:#eee}.asset-card a{display:inline-block;margin:8px}.asset-card p{font-size:13px}.asset-status{display:block}'''
     script_source = Path(__file__).resolve().parents[1] / 'assets' / 'copy_article.js'

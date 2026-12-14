@@ -1,19 +1,28 @@
-# Zhihu video workflow
+# Zhihu
 
-## Prepare the upload
+## Weekly articles
+
+- Check 创作中心 → 草稿箱 → 文章草稿 before opening 写文章. Use the article editor for the complete text, including headings, citations, images and credits.
+- When pasting in sections, place the caret on a fresh line after the intended paragraph. In 图片, select the upload icon above 本地图片上传. Wait for the uploaded count and choose 插入图片. Verify the previous and next paragraphs, since an insertion can default to the beginning of the article.
+- Use 添加文章封面 for a separate cover. Set 创作声明 from the selection menu beside the help button. Choose relevant article topics. Use a column only when it is configured and available.
+- Verify the saved-draft indicator, headings, working links and loaded images. Keep the article edit page available for review.
+
+## Videos
+
+### Prepare the upload
 
 - Check the signed-in profile at [创作中心](https://www.zhihu.com/creator). Choose 发视频 or open [视频上传](https://www.zhihu.com/upload-video). A campaign overlay can intercept the first click. Close it and check the new tab for 上传视频 before choosing a file.
 - If a matching upload may already exist, check [内容管理](https://www.zhihu.com/creator/manage/creation) and 草稿箱 first. Match by opening sentence, duration and recency as well as title. Video entries can appear under 全部 as a description with a /pin/ link.
 - Upload the confirmed final MP4. Check 上传成功 and duration (the editor may truncate fractional seconds). If the wrong version is present, use 替换视频 in the existing draft.
 
-## Fill and verify
+### Fill and verify
 
 - Replace the filename in 标题. Paste the final description into the rich text editor under 标题与介绍 and verify both fields in the preview. Preserve the author's paragraph breaks.
 - Choose 选封面 → 本地上传 → 点击上传或将文件拖入此区域. The middle step switches tabs. The upload area opens the file chooser. Use the supplied landscape cover for the 16:9 slot, inspect the crop, then click 确认选择.
 - Set 视频标记 explicitly. For AI-generated narration or visuals choose 含 AI 生成内容 and confirm. Verify 原创视频 independently against authorship and the author's preferences.
 - Choose 所属领域 from the current options using the matching local series category when available. Only configure 专栏收录, 圈子 and topics when applicable on Zhihu. A collection on another platform does not establish a Zhihu column.
 
-## Handoff and recovery
+### Handoff and recovery
 
 - Wait for 草稿保存中 to change to a saved indicator such as 刚刚 · 草稿. In review mode leave the editor open at 发布视频. Record the saved status separately from submission.
 - If the editor closes, the user takes over or a submission result is unclear, check 内容管理 before retrying. 审核中 means submitted and pending review. Stop there and do not upload again. Report public availability only when confirmed. If only a draft exists, resume that draft.
