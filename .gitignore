@@ -8,5 +8,6 @@ node_modules/
 **/output/
 **/preview-contact-sheet.png
 publishing.json
+author-voice.md
 publishing.local.*
 .local/

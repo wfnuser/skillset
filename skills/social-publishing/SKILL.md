@@ -1,6 +1,6 @@
 ---
 name: social-publishing
-description: Prepare or publish a video, image post, or article on Xiaohongshu, Bilibili, Zhihu, or Douyin. Coordinate weekly blog and WeChat article handoffs. Use for publishing forms, drafts, covers, series, and per-platform settings.
+description: Draft, edit, prepare or publish social posts, videos and articles on X (Twitter, 推特), Xiaohongshu, Bilibili, Zhihu or Douyin. Use for author voice, thread length and previews, bios, publishing forms, covers, and weekly blog or WeChat handoffs.
 ---
 
 # Social Publishing
@@ -10,6 +10,8 @@ Work from the finished media and the author's latest wording. By default, prepar
 ## Load the author's configuration
 
 Read [references/configuration.md](references/configuration.md) and the local configuration for the requested platform and series. Keep account identities, collection/group names, fixed captions, and campaign preferences out of this public Skill. Current user instructions take precedence; configuration never grants permission to publish by itself.
+
+Before drafting, editing or matching a voice, read the optional [private writing profile](references/configuration.md#author-voice) and the latest author text. For proofreading keep the structure and change only the requested wording. A request for alternatives leaves the live text alone. Recheck the target field immediately before writing and protect concurrent edits.
 
 ## Shared workflow
 
@@ -30,6 +32,7 @@ Read [references/configuration.md](references/configuration.md) and the local co
 
 ## Platform references
 
+- X / Twitter (推特): read [references/x.md](references/x.md) for posts, threads, profile copy, media and the [weighted length check](scripts/check_x_thread.cjs). Check each post independently, including any final link. Put the point where the reader will see it without expanding the thread.
 - Xiaohongshu: read [references/xiaohongshu.md](references/xiaohongshu.md).
 - Bilibili: read [references/bilibili.md](references/bilibili.md).
 - Zhihu: read [references/zhihu.md](references/zhihu.md).

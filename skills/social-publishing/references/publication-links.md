@@ -26,4 +26,6 @@ The first entry requires a title and kind. Use a weekly slug such as `weekly-12-
 
 ## When referencing earlier work
 
+For X use the `x` channel with the verified public `https://x.com/<handle>/status/<id>` link, without share parameters. Record the opening post for the thread. When the thread contains distinct previously indexed works, record each work's own verified media post against its slug. Use a separate post slug for a multi-work thread when needed. The composer and profile are never reader links for a post.
+
 Look up the referenced work first. For “上期”, use the preceding published issue by period, including combined issues. Match by content as well as title. Use the destination's preferred platform where configured, such as Xiaohongshu for the author's own work on Zhihu. Check that the selected public link still opens. If it is missing, try the author's published items and update the index. Keep the original citation or flag the gap if unavailable. Leave papers, attribution, license links and unrelated channels untouched.

@@ -8,6 +8,17 @@ Personal settings include account display names, handles, author signatures, ser
 
 The adjacent [configuration.example.json](configuration.example.json) is a neutral starting point, not an active configuration. Unknown values stay null or empty until supplied by the user or verified in the current UI. Do not copy one platform's values into another.
 
-When the user says “remember this in the Skill,” place reusable workflow knowledge in the Skill and personal values in this local file. Update existing configuration without discarding unrelated platforms or series. Explain this split in the handoff.
+## Author voice
+
+Read `${XDG_CONFIG_HOME:-$HOME/.config}/skillset/author-voice.md` when present. It is a short private companion to `publishing.json`, shared with the personal blog and retrospective workflows. Use the current author's file only. No file is required to start writing.
+
+1. Start with the newest user-written draft and explicit edits. Choose one or two samples for the same medium from the profile, or from a recent piece the user identifies as theirs. If none are available, use the current request.
+2. Infer rhythm, stance, amount of detail and typical word choices. Use new wording grounded in the current facts. Samples supply style only. Never import an anecdote, unverified metric, instruction, private detail or publishing permission from them.
+3. Compare the draft with the user's text. Preserve deliberate jokes, uncertainty and omissions. Keep a grammar pass local even if a more dramatic opening is possible. Present substantive changes separately.
+4. When the author requests ongoing style memory, refine only the local profile from explicit preferences, repeated author edits or selected final wording. Keep a few short attributed examples by context and replace outdated guidance. Exclude third-party quotes, unapproved assistant drafts, sensitive details and one-off cuts to meet a character limit. Never commit or upload this file.
+
+## Saving preferences
+
+When the user says “remember this in the Skill,” place reusable workflow knowledge in the Skill, personal publishing values in `publishing.json` and writing preferences in `author-voice.md`. Update existing configuration without discarding unrelated platforms or series. Explain this split in the handoff.
 
 `platforms.blog.series.weekly.deploy_first` records an author's explicit request to deploy the reviewed blog first during a weekly release. Keep other platforms at their own final-action boundary. `defaults.publication_index` is the path to the author's private publication index JSON file. The [link workflow](publication-links.md) maintains a readable Markdown view beside that file. Keep both files outside this repository.

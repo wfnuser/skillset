@@ -53,6 +53,21 @@ class LinkTests(unittest.TestCase):
                      "--title", "A", "--url", link, ok=False)
         self.assertFalse(self.index.exists())
 
+    def test_x_thread(self):
+        for i, url in enumerate(["https://x.com/Example_1/status/123",
+                                 "https://twitter.com/Example_1/status/124",
+                                 "https://x.com/i/web/status/125"]):
+            self.cli("record", f"example-{i}", "x", "published", "--kind", "post",
+                     "--title", "Example", "--url", url)
+            self.assertIn(url, self.cli("find", f"example-{i}", "--platform", "x"))
+        for url in ["https://x.com/compose/post", "https://x.com/Example_1",
+                    "https://x.com/Example_1/status/draft", "https://api.x.com/a/status/127",
+                    "https://x.com/a/status/127?s=20", "https://x.com/a/status/127#private",
+                    "https://other.example/a/status/127"]:
+            self.cli("record", "invalid", "x", "published", "--kind", "post",
+                     "--title", "Invalid", "--url", url, ok=False)
+        self.assertNotIn("Invalid", self.note.read_text())
+
     def test_share_and_adjacent_note(self):
         args = ("record", "v1", "xiaohongshu", "published", "--kind", "video", "--title", "A")
         url = "https://www.xiaohongshu.com/discovery/item/" + "1"*24 + "?xsec_token=demo&xsec_source=pc_share"

@@ -16,7 +16,7 @@ Personal Agent Skills maintained by [wfnuser](https://github.com/wfnuser). Each 
 | Skill | Purpose |
 | --- | --- |
 | `xiaohongshu-longform` | Compile long-form prose into a continuous-reading Xiaohongshu carousel with natural pagination and recurring series presets. |
-| `social-publishing` | Prepare or publish Xiaohongshu, Bilibili, and Zhihu content with separate platform settings and an explicit final-action boundary. |
+| `social-publishing` | Prepare or publish X threads, Xiaohongshu, Bilibili, Zhihu and Douyin content. Check weighted length and respect separate platform settings and author review. |
 | `wechat-article-draft` | Format Markdown in the 绿意 theme and save a WeChat Official Account draft with a cover and a native account card for author review. |
 | `super-reading` | Produce a fixed three-page paper-reading deck and matching HTML explainer. |
 | `interactive-teaching-html` | Build source-grounded or standalone interactive teaching pages with natural derivations, linked visualizations, and optional self-tests. |
@@ -66,6 +66,8 @@ For local development, link all agents directly to this checkout so edits become
 Restart or open a new session after installing so each agent refreshes its Skill catalog.
 
 ## Private publishing preferences
+
+The writing and publishing Skills can read an optional private `author-voice.md` beside `publishing.json`. The [voice guide](skills/social-publishing/references/configuration.md#author-voice) explains how to use selected writing samples. The [X guide](skills/social-publishing/references/x.md) includes a local thread-length check.
 
 Public Skills contain reusable workflows and neutral examples. Personal publishing settings live outside this repository at `$XDG_CONFIG_HOME/skillset/publishing.json` (default `~/.config/skillset/publishing.json`). Account names, collections, groups, signatures, and recurring captions are not pushed to GitHub. See the `social-publishing` configuration reference for the example format. Sync this file privately if multiple machines should share the same preferences.
 

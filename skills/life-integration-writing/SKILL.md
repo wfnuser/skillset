@@ -50,6 +50,8 @@ Use a flat list under a shared heading such as `### 文献阅读`: one paper tit
 
 ## Interpretation and voice
 
+Before writing or polishing, read the author's private `${XDG_CONFIG_HOME:-$HOME/.config}/skillset/author-voice.md` if present. Use the retrospective guidance and one or two relevant excerpts for cadence only. The latest author draft, selected structure and corrections take priority. Exclude sample events and other platforms' conventions. If absent, continue with the author's own recent entries.
+
 - Write in a candid, first-person, concrete, lightly conversational voice.
 - Preserve uncertainty with language such as “可能”“感觉”“某种程度上”.
 - Do not force unrelated events into one grand theme.

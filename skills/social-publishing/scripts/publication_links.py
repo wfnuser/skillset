@@ -16,6 +16,7 @@ from urllib.parse import parse_qsl, unquote, urlsplit
 CHANNELS = {
     "blog": "博客", "xiaohongshu": "小红书", "zhihu": "知乎", "bilibili": "B 站",
     "douyin": "抖音", "wechat": "公众号", "wechat_channels": "视频号", "youtube": "YouTube",
+    "x": "X",
 }
 HOSTS = {
     "xiaohongshu": ("xiaohongshu.com", "xhslink.com"),
@@ -23,6 +24,7 @@ HOSTS = {
     "douyin": ("douyin.com",), "wechat": ("mp.weixin.qq.com",),
     "wechat_channels": ("channels.weixin.qq.com", "weixin.qq.com", "weixin.qq.com.cn"),
     "youtube": ("youtube.com", "youtu.be"),
+    "x": ("x.com", "twitter.com"),
 }
 TYPES = {"weekly": "周记", "video": "视频", "article": "文章", "post": "图文"}
 STATES = {"handoff": "待核实", "submitted": "已提交", "review": "审核中",
@@ -56,6 +58,10 @@ def check_url(channel, url):
         raise ValueError("Use the deployed blog page")
     if channel == "wechat" and not re.match(r"^/s(?:/|$)", path):
         raise ValueError("Use the public article share link")
+    if channel == "x" and (
+            host not in {"x.com", "www.x.com", "twitter.com", "www.twitter.com", "mobile.twitter.com"}
+            or u.fragment or not re.fullmatch(r"/(?:[a-z0-9_]{1,15}|i/web)/status/[1-9][0-9]*/?", u.path, re.I)):
+        raise ValueError("Use a public X post permalink")
     params = dict(parse_qsl(u.query, keep_blank_values=True))
     if set(params) - QUERY.get(channel, set()) or "=" in unquote(u.fragment):
         raise ValueError("Remove tracking, session and non-reader parameters")

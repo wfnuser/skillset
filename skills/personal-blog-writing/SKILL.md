@@ -33,6 +33,8 @@ When a passage would require a meaningful change of tone, claim, interpretation,
 
 ## Voice contract
 
+Read `${XDG_CONFIG_HOME:-$HOME/.config}/skillset/author-voice.md` if present. Use its blog guidance and one or two matching excerpts for rhythm and register only. Keep the latest author draft and current editing scope primary. Do not import sample anecdotes, personal facts or social-platform conventions from the profile into the article. Without a profile, continue from the supplied text and neighboring entries.
+
 Prefer writing that is:
 
 - first-person, conversational, concrete, and candid;

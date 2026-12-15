@@ -7,6 +7,11 @@
     "cover_policy": "use_existing_generated_variants"
   },
   "platforms": {
+    "x": {
+      "handle": null,
+      "prefer_standard_posts": true,
+      "series": {"math_visualization": {"source_platform": null, "collection_link_at_end": false, "collection": null, "collection_url": null}}
+    },
     "blog": {"series": {"weekly": {"format": "article", "deploy_first": false}}},
     "xiaohongshu": {
       "account_display_name": null,
