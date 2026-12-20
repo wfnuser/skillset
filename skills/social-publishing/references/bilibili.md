@@ -1,5 +1,9 @@
 # Bilibili
 
+## 图文动态
+
+For cards use a native dynamic post with images. Check existing dynamics first. Fill the title even if marked optional whenever a title is supplied. Read the current length counter, including the 20-character field where shown. Fill the separate body with the approved short introduction. Verify the first card and all thumbnails after upload. An active 发布 button alone says nothing about the title or body. Do not send a duplicate 专栏 or inherit its collection, cover or video tags.
+
 ## Weekly articles
 
 - Open 专栏投稿 and check 草稿箱 for the same issue before 新的创作. Use the editable article pane, not the phone preview. A video series and a 专栏文集 are separate. Do not create a new 文集 without a request.

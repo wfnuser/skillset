@@ -1,11 +1,21 @@
 ---
 name: social-publishing
-description: Draft, edit, prepare or publish social posts, videos and articles on X (Twitter, 推特), Xiaohongshu, Bilibili, Zhihu or Douyin. Use for author voice, thread length and previews, bios, publishing forms, covers, and weekly blog or WeChat handoffs.
+description: Coordinate one-request publishing (一键发布) of 图文, source-based social cards, translations, blogs, weeklies, videos and X threads across Xiaohongshu, Zhihu, Bilibili, Douyin, WeChat Official Accounts, GitHub Pages and X/Twitter. Use for platform copy, author review, drafts, bios, covers, submission and verified links.
 ---
 
 # Social Publishing
 
-Work from the finished media and the author's latest wording. By default, prepare all requested fields, save where supported, and leave the live editor open for the author's final publication. A later explicit instruction to publish a specific post on a specific platform overrides that default for that post only; it does not authorize publishing on the other platforms.
+Own release decisions, platform copy, submission and verification. Use the approved source or the author's latest edits. For a preparation request, fill all requested fields and leave the final action to the author. With a clear instruction to publish an identified work to specific destinations, carry it through and verify those destinations. Approval of wording alone leaves the publication decision open. Keep prior explicit authorization in scope across turns.
+
+## Choose the route first
+
+For a multi-platform request or a 图文, article or weekly release, read [Release workflow](references/release.md). Resolve the requested scope before opening editors. One request can cover a batch. A channel list, local setting, or the word “一键” does not expand that scope.
+
+- **图文 / cards**. Discrete visual points. Send the images to 小红书图文、知乎想法、B 站动态、抖音图文、公众号图片消息. Write a separate text version for X. For a translation, excerpt or reworked hit post, also read [Source adaptations](references/adaptations.md). Use `guizang-social-card-skill` for card production when needed.
+- **博客 / article**. Preserve the full reading sequence. Use the blog and native article editors, with continuous reading pages for photo platforms. Weekly is an article preset. The release guide maps the writing, rendering and WeChat Skills to their parts.
+- **Videos, individual answers, bios and focused edits**. Go directly to the relevant platform guide. A Zhihu answer remains a separate work even during a simultaneous carousel release.
+
+Use [plan_release.py](scripts/plan_release.py) for repeatable batch routing, duplicate checks and card package inspection. It only reads local inputs. Complete actual editor work with the available platform tools. Never report an offline check as a live submission.
 
 ## Load the author's configuration
 
@@ -15,10 +25,7 @@ Before drafting, editing or matching a voice, read the optional [private writing
 
 ## Shared workflow
 
-- Follow the author's GitHub-first instruction for approved weekly releases. Check `platforms.blog.series.weekly.deploy_first` and the weekly preset. Push and verify the deployment, listing, article and images before other platforms use the permalink. Never include unrelated commits. A single-channel request or a request limited to drafts, revisions or exports does not trigger this sequence.
-- Read [Publication links](references/publication-links.md) before referencing older work and after each submission or manual handoff. Look up the matching work and platform, capture the public URL as soon as available, and reconcile pending entries. Never cite an edit page or a submission receipt as a published article.
-
-- For weekly posts, use the weekly publishing preset in `life-integration-writing` and the local `series.weekly` entry for each destination. GitHub Pages takes a blog article, Zhihu and Bilibili take long-form articles, WeChat takes a 公众号文章, and Xiaohongshu and Douyin take 图文. Prefer native articles where supported. Video instructions and video collections apply only to video uploads.
+- Read [Publication links](references/publication-links.md) before reusing earlier work and after each submission or handoff. Reconcile pending entries before retrying. Retain a verified public link per destination. Keep one stable work ID across formats.
 - For long-form drafts, retain links and inline images from the latest article. Upload local originals where remote imports fail. For carousels, check the ordered images and use platform-specific captions. Check for an existing draft before creating one. Reopen saved drafts when possible and leave the final action to the author.
 - When asked to mirror an edited post, read the actual post detail or latest editor text. A management list can omit the body. Preserve the title, wording and intentional deletions. Carry relevant topics into native fields and omit source-only campaigns unless requested.
 
@@ -38,6 +45,6 @@ Before drafting, editing or matching a voice, read the optional [private writing
 - Zhihu: read [references/zhihu.md](references/zhihu.md).
 - Douyin: read [references/douyin.md](references/douyin.md).
 - WeChat Channels (视频号). Check `platforms.wechat_channels.prepare_copy_pack_with_video` for every video handoff, including cross-posts. When enabled, save a small offline `wechat-channels.html` beside the episode with separate copy buttons for the full description (series title, latest author wording and relevant hashtags) and a punctuation-light short title. Provide a manual copy fallback and relative links to the MP4 and both covers. Keep campaign tags exclusive to their source platform. Keep declaration reminders outside the copied text. Include both fields directly in chat. Never put session links or credentials in the file. A copy pack does not authorize submission.
-- WeChat Official Account articles use the existing `wechat-article-draft` Skill; keep its formatting, image hosting, and account-card rules there. Weekly naming and fixed fields remain in `life-integration-writing`'s weekly publishing preset.
+- WeChat Official Account photo messages use [the native photo workflow](references/wechat.md). For articles use the existing `wechat-article-draft` Skill; keep its formatting, image hosting, and account-card rules there. Weekly naming and fixed fields remain in `life-integration-writing`'s weekly publishing preset.
 
 Record reusable UI behavior in the platform reference and personal values in the local configuration. Do not turn a campaign's current availability or a one-off title into a permanent default.

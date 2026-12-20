@@ -1,5 +1,11 @@
 # Zhihu
 
+## 图文想法 and separate answers
+
+For a carousel choose 写想法 in 创作中心. Fill both 标题 where present and 分享你此刻的想法. Check that every thumbnail has loaded. A blank placeholder among the final images is not an upload. Verify the visible text after the last upload and any saved draft. Keep article column settings out of 想法.
+
+A question answer belongs in its own answer editor and under a separate work ID. Check the question and the existing answer or draft. A screenshot is supporting evidence. Verify that the substantive answer appears as text around it and that the draft saved. Never replace a user's edits with the caption from an unrelated carousel.
+
 ## Links to the author's work
 
 - For references to the author's own videos and articles, read `platforms.zhihu.preferred_work_link_platform` before filling the Zhihu version. Keep the canonical article and the other platforms' links unchanged. Retain primary sources for research, data, credits and licenses.

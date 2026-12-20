@@ -1,6 +1,11 @@
 {
   "schema_version": 1,
   "defaults": {
+    "destinations": {
+      "cards": ["xiaohongshu", "zhihu", "bilibili", "douyin", "wechat", "x"],
+      "article": ["blog", "zhihu", "bilibili", "wechat", "xiaohongshu", "douyin"],
+      "weekly": ["blog", "xiaohongshu", "zhihu", "bilibili", "douyin", "wechat"]
+    },
     "final_action": "author_review",
     "publication_index": null,
     "own_work_original": true,

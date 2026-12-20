@@ -2,6 +2,14 @@
 
 Use `platforms.x`, the selected series, and the private [author voice](configuration.md#author-voice). Distinguish copy suggestions, preparing an editor, and publishing. A request to review wording or a bio stays in chat unless the user asks for a live edit. Honor an explicit instruction to publish only the agreed work.
 
+## Source-led quote posts
+
+For adapted card sets, follow [the adaptation guide](adaptations.md). Keep the source post URL, any figure file and the copy in separate fields. Write `X.txt` with only the text the user will see. A requested text review happens there before using the live composer. Lead with attribution and the core point. Use short numbered paragraphs for independent ideas. Attach the original chart in the same post as the claim, with an accurate description where available. A card deck, a naked repost and a reply each lose part of this request.
+
+When the user selects one long text and the account supports it, keep their paragraphs. Check the opening through the first complete point against the standard preview and the whole text against the actual long-post counter. The full draft exceeding the standard target is intentional here. If it cannot fit, prepare a numbered thread and review a material change of format. For regular threads check each post separately as below.
+
+In Quote, inspect the author, original title and post identity, the actual Add a comment field, attachment thumbnail and account. A quoted article preview alone is an empty draft. After submission, open the account's status permalink, expand it, check all points, the photo and the referenced status. Save the publisher's URL in the publication index, keeping the quoted author's URL in the sources.
+
 ## Compose for the timeline
 
 - For a cross-post, use the latest published source or approved master indicated by `source_platform`. Preserve the work, facts, full media and order. Adapt the caption to X. Keep outtakes, alternate cuts and campaign tags out unless requested.
@@ -12,7 +20,7 @@ Use `platforms.x`, the selected series, and the private [author voice](configura
 
 ## Check length per post
 
-When `prefer_standard_posts` is true or unspecified, aim for at most 280 weighted characters per post, even on a long-post account. Leave some room for hand edits when practical. This is a readability target, not a guarantee about display. [X counting rules](https://docs.x.com/fundamentals/counting-characters) generally count CJK and emoji as two, basic Latin as one and recognized links as 23. Count final whitespace, punctuation, numbering, hashtags and link separators. Do not use a raw string length.
+For standard posts and threads, when `prefer_standard_posts` is true or unspecified, aim for at most 280 weighted characters per post, even on a long-post account. Follow the opening check above for an explicitly selected long post. Leave some room for hand edits when practical. The actual preview can vary. [X counting rules](https://docs.x.com/fundamentals/counting-characters) generally count CJK and emoji as two, basic Latin as one and recognized links as 23. Count final whitespace, punctuation, numbering, hashtags and link separators. Do not use a raw string length.
 
 Run the local check from the Skill directory with a JSON array, one exact string per post. It prints counts and warnings without logging copy. Use `--reserve-link` only for a pending link on a new line at the end. Recheck with the actual URL and any label before handoff.
 

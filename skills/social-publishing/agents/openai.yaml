@@ -1,0 +1,4 @@
+interface:
+  display_name: "Social Publishing · 跨平台发布"
+  short_description: "按图文、博客或周记准备各平台文案，检查素材与授权并核对发布链接"
+  default_prompt: "用 $social-publishing 识别这份内容适合图文还是文章，按我的平台设置准备发布，先给我看文字和各平台的安排。"

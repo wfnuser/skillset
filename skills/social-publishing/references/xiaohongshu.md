@@ -1,5 +1,9 @@
 # Xiaohongshu
 
+## 图文
+
+For ordered cards use 上传图文. Check published notes and matching drafts first, including when the author was editing on another device. Select only numbered image files. Verify the preview order, count and first-card crop. Recheck both title and body after upload. Use real topics. Do not apply weekly or video collection, group or signature defaults to a standalone digest. After a submission check the public note's title, account and image count. Use 分享 → 复制链接 when a bare note URL fails, and verify the shared page before indexing it.
+
 ## Configured settings
 
 - Read the collection, title pattern, topics, group, and caption closing from the matching local series configuration. Do not reuse weekly settings for a math video.

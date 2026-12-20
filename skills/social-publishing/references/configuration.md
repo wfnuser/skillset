@@ -22,3 +22,9 @@ Read `${XDG_CONFIG_HOME:-$HOME/.config}/skillset/author-voice.md` when present. 
 When the user says “remember this in the Skill,” place reusable workflow knowledge in the Skill, personal publishing values in `publishing.json` and writing preferences in `author-voice.md`. Update existing configuration without discarding unrelated platforms or series. Explain this split in the handoff.
 
 `platforms.blog.series.weekly.deploy_first` records an author's explicit request to deploy the reviewed blog first during a weekly release. Keep other platforms at their own final-action boundary. `defaults.publication_index` is the path to the author's private publication index JSON file. The [link workflow](publication-links.md) maintains a readable Markdown view beside that file. Keep both files outside this repository.
+
+## Batch destinations
+
+`defaults.destinations` has separate optional arrays for `cards`, `article` and `weekly`. Use the keys in the adjacent example. Arrays contain platform IDs in preferred order. An explicit target list replaces them for that request. Missing keys use the [release table](release.md), with X for card releases and GitHub Pages for full articles. The weekly preset also honors `platforms.blog.series.weekly.deploy_first` on approved deployments. A single destination still stays single. The lists are planning preferences only.
+
+Keep personal wording for each format and channel in the private author profile. The public [adaptation guide](adaptations.md) describes the mechanics. A private preference for long X digests can coexist with standard-length original threads. Never load weekly signatures, campaigns or group names for an unrelated adaptation.

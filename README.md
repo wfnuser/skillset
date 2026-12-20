@@ -16,7 +16,7 @@ Personal Agent Skills maintained by [wfnuser](https://github.com/wfnuser). Each 
 | Skill | Purpose |
 | --- | --- |
 | `xiaohongshu-longform` | Compile long-form prose into a continuous-reading Xiaohongshu carousel with natural pagination and recurring series presets. |
-| `social-publishing` | Prepare or publish X threads, Xiaohongshu, Bilibili, Zhihu and Douyin content. Check weighted length and respect separate platform settings and author review. |
+| `social-publishing` | Route [multi-platform releases](skills/social-publishing/references/release.md) by format. Coordinate original or adapted cards, full articles, weekly posts, videos and X text with author review and link verification. |
 | `wechat-article-draft` | Format Markdown in the 绿意 theme and save a WeChat Official Account draft with a cover and a native account card for author review. |
 | `super-reading` | Produce a fixed three-page paper-reading deck and matching HTML explainer. |
 | `interactive-teaching-html` | Build source-grounded or standalone interactive teaching pages with natural derivations, linked visualizations, and optional self-tests. |
